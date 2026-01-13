@@ -6,6 +6,11 @@ Serve para que a aplicação possa se adequar a diferentes dispositivos (mobile,
 # Media Queries
 é uma funcionalidade do css que usamos para aplicar essa responsividade 
 
+## Tipos
+Mobile first
+Desktop first
+
+
 # Comandos git
 - Clona o repositório
 git clone https://...
